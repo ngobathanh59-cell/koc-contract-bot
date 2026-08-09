@@ -1,0 +1,9 @@
+{
+    "name": "koc-contract-bot",
+    "version": "1.0.0",
+    "description": "Tu dong tao hop dong KOC tu Lark Base -> Lark Docs",
+    "main": "server.js",
+    "engines": { "node": ">=18" },
+    "scripts": { "start": "node server.js" },
+    "dependencies": { "express": "^4.19.2" }
+}
